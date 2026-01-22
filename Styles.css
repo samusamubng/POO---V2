@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: url(floresta.jpg) no-repeat center center/cover;
+}
+
+.tarefa.concluida span {
+    text-decoration: line-through;
+    color: #000000;
+}
+
+.stats {
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 20px;
+    padding: 50px;
+    background: #011401;
+    border-radius: 10px;
+}
+
+.bloco {
+    width: 500px;
+    border: 2px solid #000000;
+    font-size: 18px;
+    border-radius: 12px;
+    padding: 50px;
+    margin: 5px;
+    background-color: rgba(220, 247, 255, 0.521);
+    text-align: center;
+}
+.adicionar-tarefa {
+    flex: 0;
+    padding: 10px;
+}
+#nova-tarefa {
+    flex: 0;
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+#btn-adicionar {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: border-color 0.3s;
+    background-color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+ul {
+    border: 2.5px solid #000000;
+    background-color: #003b00;
+    border-radius: 8px;
+    
+}
+
+li {
+    margin-right: auto;
+    display: flex;
+}
